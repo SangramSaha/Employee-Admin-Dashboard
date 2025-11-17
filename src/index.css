@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{
+  background-color: black;
+}
+/* hide scrollbar initially */
+/* hide scrollbar visually across browsers but keep scrolling functional */
+#tasklist {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+#tasklist::-webkit-scrollbar {
+  display: none;             /* Chrome, Safari, Opera */
+}
+
